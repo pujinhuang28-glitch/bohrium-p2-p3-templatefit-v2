@@ -1,0 +1,225 @@
+{
+ "schema": "tfit-plan/1.0",
+ "meta": {
+  "title": "Dose-dependent activation of a synthetic reporter in human cells",
+  "subtitle": "A. Researcher | Synthetic Example University | Group meeting",
+  "audience": "group meeting",
+  "duration_min": 10,
+  "language": "en",
+  "slide_count": 6,
+  "case_id": "demo-regular",
+  "template": "input/template.pptx",
+  "paper": "input/paper.pdf",
+  "origin": "starting_deck",
+  "uncertainty": [],
+  "limitations": []
+ },
+ "slides": [
+  {
+   "id": "s1",
+   "kind": "title",
+   "layout": "Title Slide",
+   "title": "Dose-dependent activation of a synthetic reporter",
+   "subtitle": "A. Researcher | Synthetic Example University | Group meeting",
+   "claim": "Dose-dependent activation of a synthetic reporter",
+   "bullets": [],
+   "figure": null,
+   "table": null,
+   "chart": null,
+   "source": "p. 1",
+   "notes": "Open with the question: does the reporter stay predictable across a dose range? Say that the deck adapts an existing draft to the lab template, then move to the next slide.",
+   "placeholders": {},
+   "_source_slide": 1,
+   "font_sizes": {
+    "title": 43
+   }
+  },
+  {
+   "id": "s2",
+   "kind": "content",
+   "layout": "Title and Content",
+   "title": "The response is tested at a single dose too often",
+   "subtitle": "",
+   "claim": "The response is tested at a single dose too often",
+   "bullets": [
+    {
+     "text": "Synthetic reporter circuits are usually tested at one dose.",
+     "level": 0,
+     "evidence": ""
+    },
+    {
+     "text": "A single dose cannot separate a monotonic response from a threshold effect.",
+     "level": 0,
+     "evidence": ""
+    },
+    {
+     "text": "We ask whether the response rises from 0 to 20 uM and replicates across backgrounds.",
+     "level": 0,
+     "evidence": ""
+    }
+   ],
+   "figure": null,
+   "table": null,
+   "chart": null,
+   "source": "Source: p. 1, Introduction",
+   "notes": "Explain the gap in one sentence, then point to the two questions on the page. Do not add numbers that are not in the paper.",
+   "placeholders": {},
+   "_source_slide": 2,
+   "font_sizes": {
+    "title": 41
+   }
+  },
+  {
+   "id": "s3",
+   "kind": "content",
+   "layout": "Title and Content",
+   "title": "Methods: four doses, six samples per dose",
+   "subtitle": "",
+   "claim": "Methods: four doses, six samples per dose",
+   "bullets": [
+    {
+     "text": "Cells exposed to 0, 5, 10 and 20 uM for 24 h.",
+     "level": 0,
+     "evidence": ""
+    },
+    {
+     "text": "Reporter signal measured in triplicate wells and normalised to vehicle.",
+     "level": 0,
+     "evidence": ""
+    },
+    {
+     "text": "Six independent samples per dose; two-sided test.",
+     "level": 0,
+     "evidence": ""
+    }
+   ],
+   "figure": null,
+   "table": null,
+   "chart": null,
+   "source": "Source: p. 1, Methods",
+   "notes": "Walk through the design briefly; the audience needs the dose range and n, not the protocol. Bridge to the response data on the next slide.",
+   "placeholders": {},
+   "_source_slide": 3,
+   "font_sizes": {}
+  },
+  {
+   "id": "s4",
+   "kind": "chart",
+   "layout": "Title and Content",
+   "title": "Signal rises monotonically from 0 to 20 uM",
+   "subtitle": "",
+   "claim": "Signal rises monotonically from 0 to 20 uM",
+   "bullets": [],
+   "figure": null,
+   "table": null,
+   "chart": {
+    "type": "column",
+    "label": "Table 1",
+    "caption": "Table 1 | Reporter signal by dose (mean of six samples).",
+    "source": "Source: p. 2, Table 1",
+    "unit": "",
+    "title": "Relative reporter signal",
+    "categories": [
+     "0",
+     "5",
+     "10",
+     "20"
+    ],
+    "series": [
+     {
+      "name": "Relative signal",
+      "values": [
+       25.0,
+       27.0,
+       28.0,
+       51.0
+      ]
+     }
+    ],
+    "show_values": true,
+    "data_file": "data/chart_s04.csv",
+    "x": "Category",
+    "y": [
+     "Relative signal"
+    ],
+    "number_format": null
+   },
+   "source": "Source: p. 2, Table 1",
+   "notes": "Point to the 10 uM bar first (28.0 units, 12.5% above vehicle), then the 20 uM bar (51.0 units, 5.1-fold). State that the 5 uM change is small. Transition to the figure.",
+   "placeholders": {},
+   "_source_slide": 4,
+   "font_sizes": {}
+  },
+  {
+   "id": "s5",
+   "kind": "result",
+   "layout": "Title and Content",
+   "title": "Dose-response curve: 12.5% at 10 uM, 5.1-fold at 20 uM",
+   "subtitle": "",
+   "claim": "Dose-response curve: 12.5% at 10 uM, 5.1-fold at 20 uM",
+   "bullets": [],
+   "figure": {
+    "label": "Figure 1",
+    "caption": "Figure 1 | Dose-dependent reporter signal. Values are mean +/- s.d. (n = 6 per dose).",
+    "source": "Source: p. 2, Figure 1; p. 2, Results",
+    "type": "data",
+    "provenance": "",
+    "path": "figures/s05_img1.png",
+    "native_px": [
+     1200,
+     600
+    ],
+    "composite": false,
+    "composed_from": [],
+    "sha256": "0921b939abba04d57c503651de8bd8ec875f759956d6e04fe538a0bb2e99888a"
+   },
+   "table": null,
+   "chart": null,
+   "source": "Source: p. 2, Figure 1; p. 2, Results",
+   "notes": "Point to the axis label and the 12.5% value. Mention the 5.1-fold result at 20 uM. If asked about error bars, say they are s.d. across six samples.",
+   "placeholders": {},
+   "_source_slide": 5,
+   "font_sizes": {
+    "title": 35
+   }
+  },
+  {
+   "id": "s6",
+   "kind": "closing",
+   "layout": "Title Slide",
+   "title": "Conclusion: predictable in this model, not yet clinical",
+   "subtitle": "",
+   "claim": "Conclusion: predictable in this model, not yet clinical",
+   "bullets": [
+    {
+     "text": "Response rose monotonically from 0 to 20 uM.",
+     "level": 0,
+     "evidence": ""
+    },
+    {
+     "text": "Replication in two of three backgrounds supports the primary assay.",
+     "level": 0,
+     "evidence": ""
+    },
+    {
+     "text": "Three cell lines and no in vivo work limit generalisation.",
+     "level": 0,
+     "evidence": ""
+    }
+   ],
+   "figure": null,
+   "table": null,
+   "chart": null,
+   "source": "Source: p. 2, Discussion; p. 2, Limitations",
+   "notes": "Return to the question from the opening slide and answer it in one sentence. Name the limitation honestly, then invite questions.",
+   "placeholders": {},
+   "_source_slide": 6,
+   "font_sizes": {
+    "title": 43,
+    "subtitle": 26
+   }
+  }
+ ],
+ "_example": true,
+ "_note": "Example plan from the synthetic regular case (not an official case or answer). Paths are relative placeholders; see references/VERIFICATION.md."
+}
